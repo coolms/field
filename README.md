@@ -4,8 +4,8 @@ Field definitions for the CoolMS platform: the definition model and its value
 objects, the field-type and widget registries, and the ports a host application
 implements to store and resolve them.
 
-A *field definition* describes one configurable field — its name, type, widget,
-validation and presentation — so an application can offer fields that were not
+A *field definition* describes one configurable field (its name, type, widget,
+validation and presentation), so an application can offer fields that were not
 declared in PHP. The definitions themselves are data; this package owns their
 shape and their vocabulary, not their storage.
 
